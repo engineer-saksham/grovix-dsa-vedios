@@ -16,7 +16,6 @@ import { GrovixCompilerInterview } from "./videos/GrovixCompilerInterview";
 import { GrovixGitInterview } from "./videos/GrovixGitInterview";
 import { GrovixTwoPointerInterview } from "./videos/GrovixTwoPointerInterview";
 import { GrovixAsyncAwaitInterview } from "./videos/GrovixAsyncAwaitInterview";
-import { GarimaDeekshaTribute } from "./videos/GarimaDeekshaTribute";
 import { GrovixRagSystemDesign } from "./videos/rag/GrovixRagSystemDesign";
 
 const MyComponent: React.FC = () => {
@@ -147,15 +146,6 @@ export const MyComposition: React.FC = () => {
         id="GrovixAsyncAwaitInterview"
         component={GrovixAsyncAwaitInterview}
         durationInFrames={540}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-
-      <Composition
-        id="GarimaDeekshaTribute"
-        component={GarimaDeekshaTribute}
-        durationInFrames={2460}
         fps={30}
         width={1080}
         height={1920}
