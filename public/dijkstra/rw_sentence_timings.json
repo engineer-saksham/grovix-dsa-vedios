@@ -1,0 +1,163 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 11.45,
+    "duration": 11.45,
+    "text": "Jab bhi aap apne smartphone par navigation app open karte ho aur destination enter karte ho, aapke samne instantly multiple routes display hote hain."
+  },
+  {
+    "index": 1,
+    "start": 11.73,
+    "end": 17.95,
+    "duration": 6.22,
+    "text": "Lekin screen ke peeche, computer kaise decide karta hai sabse fastest rasta?"
+  },
+  {
+    "index": 2,
+    "start": 18.23,
+    "end": 23.08,
+    "duration": 4.85,
+    "text": "Welcome to Dijkstra's Algorithm — Real-World Applications."
+  },
+  {
+    "index": 3,
+    "start": 23.36,
+    "end": 28.74,
+    "duration": 5.38,
+    "text": "Sabse pehla aur powerful application hai Navigation Systems mein."
+  },
+  {
+    "index": 4,
+    "start": 29.02,
+    "end": 36.15,
+    "duration": 7.13,
+    "text": "City roads par delivery vehicles aur cars ke liye hazaron road intersections hote hain."
+  },
+  {
+    "index": 5,
+    "start": 36.43,
+    "end": 45.0,
+    "duration": 8.57,
+    "text": "Shortest-path algorithms live travel cost aur distance calculate karke sabse efficient route select karte hain."
+  },
+  {
+    "index": 6,
+    "start": 45.28,
+    "end": 51.16,
+    "duration": 5.88,
+    "text": "Isse travel time minimize hota hai aur daily commute faster banta hai."
+  },
+  {
+    "index": 7,
+    "start": 51.44,
+    "end": 57.9,
+    "duration": 6.46,
+    "text": "Dusra critical application hai global Computer Networks aur Internet Routing mein."
+  },
+  {
+    "index": 8,
+    "start": 58.18,
+    "end": 67.64,
+    "duration": 9.46,
+    "text": "Routers ke beech data packets transmit karne ke liye OSPF — yaani Open Shortest Path First protocol use hota hai."
+  },
+  {
+    "index": 9,
+    "start": 67.92,
+    "end": 76.87,
+    "duration": 8.95,
+    "text": "OSPF Dijkstra's algorithm use karke billions of network paths mein se lowest-delay route calculate karta hai."
+  },
+  {
+    "index": 10,
+    "start": 77.15,
+    "end": 82.45,
+    "duration": 5.3,
+    "text": "Jisse internet traffic high speed par smoothly flow karta hai."
+  },
+  {
+    "index": 11,
+    "start": 82.73,
+    "end": 88.23,
+    "duration": 5.5,
+    "text": "Teesra major application hai Robotics aur Autonomous Systems mein."
+  },
+  {
+    "index": 12,
+    "start": 88.51,
+    "end": 96.77,
+    "duration": 8.26,
+    "text": "Modern smart warehouses mein hazaron Autonomous Mobile Robots storage shelves ke beech navigate karte hain."
+  },
+  {
+    "index": 13,
+    "start": 97.05,
+    "end": 104.73,
+    "duration": 7.68,
+    "text": "Shortest-path algorithms robots ko obstacle-free aur minimum-distance path provide karte hain."
+  },
+  {
+    "index": 14,
+    "start": 105.01,
+    "end": 111.99,
+    "duration": 6.98,
+    "text": "Jisse automated parcel sorting aur warehouse logistics super efficient bante hain."
+  },
+  {
+    "index": 15,
+    "start": 112.27,
+    "end": 116.49,
+    "duration": 4.22,
+    "text": "Chautha sector hai Logistics and Transportation."
+  },
+  {
+    "index": 16,
+    "start": 116.77,
+    "end": 125.63,
+    "duration": 8.86,
+    "text": "Distribution centres se hazaron delivery trucks aur freight networks travel cost aur fuel optimize karte hain."
+  },
+  {
+    "index": 17,
+    "start": 125.91,
+    "end": 134.41,
+    "duration": 8.5,
+    "text": "Airline route planning aur cargo fleets shortest-path logic use karke millions of dollars save karti hain."
+  },
+  {
+    "index": 18,
+    "start": 134.69,
+    "end": 140.57,
+    "duration": 5.88,
+    "text": "City navigation se lekar internet routers aur autonomous robots tak."
+  },
+  {
+    "index": 19,
+    "start": 140.85,
+    "end": 145.72,
+    "duration": 4.87,
+    "text": "Dijkstra's Algorithm is powering real-world technology."
+  },
+  {
+    "index": 20,
+    "start": 146.0,
+    "end": 151.42,
+    "duration": 5.42,
+    "text": "Dijkstra's Algorithm. Powering Real-World Technology."
+  },
+  {
+    "index": 21,
+    "start": 151.7,
+    "end": 155.92,
+    "duration": 4.22,
+    "text": "Grovix Infotech. Grow with Grovix."
+  },
+  {
+    "index": 22,
+    "start": 156.2,
+    "end": 160.71,
+    "duration": 4.51,
+    "text": "Follow Grovix dot tech for more technology insights."
+  }
+]

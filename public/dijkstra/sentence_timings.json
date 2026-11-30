@@ -1,0 +1,282 @@
+[
+  {
+    "index": 0,
+    "start": 0.0,
+    "end": 5.38,
+    "duration": 5.38,
+    "text": "Imagine karo, aapko apne Home se Railway Station jaana hai."
+  },
+  {
+    "index": 1,
+    "start": 5.63,
+    "end": 11.15,
+    "duration": 5.52,
+    "text": "Aap Google Maps jaisa ek navigation application open karte ho."
+  },
+  {
+    "index": 2,
+    "start": 11.4,
+    "end": 17.57,
+    "duration": 6.17,
+    "text": "City mein multiple roads hain jo alag-alag locations ko connect karti hain."
+  },
+  {
+    "index": 3,
+    "start": 17.82,
+    "end": 22.67,
+    "duration": 4.85,
+    "text": "Sabse bada sawal: Kaun sa route sabse kam travel time lega?"
+  },
+  {
+    "index": 4,
+    "start": 22.92,
+    "end": 30.82,
+    "duration": 7.9,
+    "text": "Is real-world challenge ko solve karta hai computer science ka famous algorithm — Dijkstra's Algorithm."
+  },
+  {
+    "index": 5,
+    "start": 31.07,
+    "end": 37.33,
+    "duration": 6.26,
+    "text": "Chalo is 3D city network ko ek graph ki tarah visualize karte hain."
+  },
+  {
+    "index": 6,
+    "start": 37.58,
+    "end": 46.7,
+    "duration": 9.12,
+    "text": "Hamare paas five key locations hain: Your Home, Main Road Junction, City Market, City Hospital, aur Railway Station."
+  },
+  {
+    "index": 7,
+    "start": 46.95,
+    "end": 51.65,
+    "duration": 4.7,
+    "text": "Yahan roads hain edges, aur travel time hai unka weight."
+  },
+  {
+    "index": 8,
+    "start": 51.9,
+    "end": 56.03,
+    "duration": 4.13,
+    "text": "Algorithm start hota hai initialization se."
+  },
+  {
+    "index": 9,
+    "start": 56.28,
+    "end": 61.97,
+    "duration": 5.69,
+    "text": "Starting point hai Your Home, iska travel time hum mark karte hain 0."
+  },
+  {
+    "index": 10,
+    "start": 62.22,
+    "end": 76.24,
+    "duration": 14.02,
+    "text": "Baaki sabhi locations — Main Road Junction, City Market, City Hospital aur Railway Station ki tentative distance set hoti hai Infinity, kyunki unka shortest route abhi unknown hai."
+  },
+  {
+    "index": 11,
+    "start": 76.49,
+    "end": 82.44,
+    "duration": 5.95,
+    "text": "Ab Your Home se start karte hain aur iske neighbors explore karte hain."
+  },
+  {
+    "index": 12,
+    "start": 82.69,
+    "end": 87.25,
+    "duration": 4.56,
+    "text": "Home se Main Road Junction ka time hai sirf 1 minute."
+  },
+  {
+    "index": 13,
+    "start": 87.5,
+    "end": 91.6,
+    "duration": 4.1,
+    "text": "Aur Home se City Market ka time hai 4 minutes."
+  },
+  {
+    "index": 14,
+    "start": 91.85,
+    "end": 97.68,
+    "duration": 5.83,
+    "text": "Inme se smallest known time hai Main Road Junction ka — sirf 1 minute."
+  },
+  {
+    "index": 15,
+    "start": 97.93,
+    "end": 102.3,
+    "duration": 4.37,
+    "text": "Isliye next hum select karte hain Main Road Junction."
+  },
+  {
+    "index": 16,
+    "start": 102.55,
+    "end": 107.81,
+    "duration": 5.26,
+    "text": "Main Road Junction par aate hain, jiska current time hai 1 minute."
+  },
+  {
+    "index": 17,
+    "start": 108.06,
+    "end": 113.92,
+    "duration": 5.86,
+    "text": "Junction se City Market check karte hain: 1 plus 2 hota hai 3 minutes."
+  },
+  {
+    "index": 18,
+    "start": 114.17,
+    "end": 121.66,
+    "duration": 7.49,
+    "text": "City Market pehle 4 tha, par 3 chhota hai — toh City Market update ho gaya 3 minutes par!"
+  },
+  {
+    "index": 19,
+    "start": 121.91,
+    "end": 127.36,
+    "duration": 5.45,
+    "text": "Ab Junction se City Hospital: 1 plus 5 hota hai 6 minutes."
+  },
+  {
+    "index": 20,
+    "start": 127.61,
+    "end": 131.81,
+    "duration": 4.2,
+    "text": "Hospital ka time update hokar ho gaya 6 minutes."
+  },
+  {
+    "index": 21,
+    "start": 132.06,
+    "end": 138.92,
+    "duration": 6.86,
+    "text": "Ab unvisited locations mein se smallest time hai City Market ka — sirf 3 minutes."
+  },
+  {
+    "index": 22,
+    "start": 139.17,
+    "end": 144.69,
+    "duration": 5.52,
+    "text": "City Market se City Hospital: 3 plus 1 hota hai 4 minutes."
+  },
+  {
+    "index": 23,
+    "start": 144.94,
+    "end": 151.3,
+    "duration": 6.36,
+    "text": "City Hospital pehle 6 tha, par ab update hokar sirf 4 minutes reh gaya!"
+  },
+  {
+    "index": 24,
+    "start": 151.55,
+    "end": 157.43,
+    "duration": 5.88,
+    "text": "Aur City Market se Railway Station: 3 plus 7 hota hai 10 minutes."
+  },
+  {
+    "index": 25,
+    "start": 157.68,
+    "end": 161.26,
+    "duration": 3.58,
+    "text": "Railway Station set ho gaya 10 minutes."
+  },
+  {
+    "index": 26,
+    "start": 161.51,
+    "end": 168.25,
+    "duration": 6.74,
+    "text": "Next smallest unvisited location hai City Hospital, with current time 4 minutes."
+  },
+  {
+    "index": 27,
+    "start": 168.5,
+    "end": 175.8,
+    "duration": 7.3,
+    "text": "Hospital se destination Railway Station ka direct route: 4 plus 3 hota hai 7 minutes."
+  },
+  {
+    "index": 28,
+    "start": 176.05,
+    "end": 182.0,
+    "duration": 5.95,
+    "text": "Railway Station pehle 10 tha, jo drop hokar ban gaya sirf 7 minutes!"
+  },
+  {
+    "index": 29,
+    "start": 182.25,
+    "end": 189.26,
+    "duration": 7.01,
+    "text": "Finally, destination Railway Station confirm ho jaata hai with minimum time 7 minutes."
+  },
+  {
+    "index": 30,
+    "start": 189.51,
+    "end": 201.53,
+    "duration": 12.02,
+    "text": "Dijkstra's Algorithm ne discover kiya ultimate fastest route: Your Home, se Main Road Junction, phir City Market, phir City Hospital, aur destination Railway Station."
+  },
+  {
+    "index": 31,
+    "start": 201.78,
+    "end": 205.62,
+    "duration": 3.84,
+    "text": "Total travel time: exactly 7 minutes."
+  },
+  {
+    "index": 32,
+    "start": 205.87,
+    "end": 213.77,
+    "duration": 7.9,
+    "text": "Alternative lambe routes dim ho jaate hain, aur optimal path neon lime color mein glow karne lagta hai."
+  },
+  {
+    "index": 33,
+    "start": 214.02,
+    "end": 227.99,
+    "duration": 13.97,
+    "text": "Yeh powerful algorithm daily GPS navigation systems, computer internet routers mein packet routing, aur transportation networks mein optimal routes plan karne ke liye use hota hai."
+  },
+  {
+    "index": 34,
+    "start": 228.24,
+    "end": 230.81,
+    "duration": 2.57,
+    "text": "Dijkstra's Algorithm."
+  },
+  {
+    "index": 35,
+    "start": 231.06,
+    "end": 233.08,
+    "duration": 2.02,
+    "text": "Shortest Path."
+  },
+  {
+    "index": 36,
+    "start": 233.33,
+    "end": 235.63,
+    "duration": 2.3,
+    "text": "Smarter Decisions."
+  },
+  {
+    "index": 37,
+    "start": 235.88,
+    "end": 238.09,
+    "duration": 2.21,
+    "text": "GROVIX.TECH."
+  },
+  {
+    "index": 38,
+    "start": 238.34,
+    "end": 240.5,
+    "duration": 2.16,
+    "text": "Grow with Grovix."
+  },
+  {
+    "index": 39,
+    "start": 240.75,
+    "end": 246.46,
+    "duration": 5.71,
+    "text": "Follow Grovix dot tech for more DSA concepts explained visually."
+  }
+]

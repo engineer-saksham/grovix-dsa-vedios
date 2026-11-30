@@ -1,0 +1,17 @@
+{
+  "interviewer_q": {
+    "file": "interview/interviewer_q.mp3",
+    "duration": 4.1,
+    "words": []
+  },
+  "candidate1_a": {
+    "file": "interview/candidate1_a.mp3",
+    "duration": 3.72,
+    "words": []
+  },
+  "candidate2_a": {
+    "file": "interview/candidate2_a.mp3",
+    "duration": 11.62,
+    "words": []
+  }
+}

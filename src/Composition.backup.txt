@@ -1,0 +1,66 @@
+import {
+  AbsoluteFill,
+  CalculateMetadataFunction,
+  Composition,
+} from "remotion";
+import { COLORS, VIDEO } from "./brand/theme";
+import { ListNode } from "./components/ListNode";
+import { Arrow } from "./components/Arrow";
+import { Pointer } from "./components/Pointer";
+
+type Props = {};
+
+const calculateMetadata: CalculateMetadataFunction<Props> = () => {
+  return {};
+};
+
+export const MyComposition = () => {
+  return (
+    <Composition
+      id="MyComp"
+      component={MyComponent}
+      durationInFrames={3600}
+      fps={VIDEO.fps}
+      width={VIDEO.width}
+      height={VIDEO.height}
+      calculateMetadata={calculateMetadata}
+    />
+  );
+};
+
+export const MyComponent: React.FC<Props> = () => {
+  return (
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(circle at center, ${COLORS.bgNavy} 0%, ${COLORS.bgDark} 100%)`,
+        translate: "127.8px -1529.8px"
+      }}
+    >
+      <ListNode value={3} x={200} y={960} appearAt={0} />
+      <ListNode value={7} x={540} y={960} appearAt={15} />
+      <ListNode value={9} x={880} y={960} appearAt={30} />
+      <Arrow x1={285} x2={455} y={960} appearAt={20} />
+      <Arrow x1={625} x2={795} y={960} appearAt={35} />
+      <Pointer
+        label="slow"
+        fromX={200}
+        toX={540}
+        y={865}
+        color={COLORS.cyan}
+        position="above"
+        appearAt={50}
+        moveAt={80}
+      />
+      <Pointer
+        label="fast"
+        fromX={200}
+        toX={880}
+        y={1055}
+        color={COLORS.success}
+        position="below"
+        appearAt={50}
+        moveAt={80}
+      />
+    </AbsoluteFill>
+  );
+};
